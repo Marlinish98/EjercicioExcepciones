@@ -69,7 +69,7 @@ foreach (double nota in ListaNotas)
 {
     suma += nota;
 }
-
+//Resultados totales
 double promedio = suma / ListaNotas.Count;
 Console.WriteLine("");
 Console.WriteLine("RESULTADO DE LAS NOTAS");
